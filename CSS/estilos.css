@@ -1,0 +1,110 @@
+/* Reset básico de márgenes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background-color: #141414;
+    color: #000000;
+}
+
+/* SELECTOR DE ELEMENTO */
+h1 {
+    color: #7049FF;
+    margin: 10px;
+    text-align: center;
+}
+
+/* SELECTOR DE ID */
+#titulo-principal {
+    background-color: #9782e2;
+    padding: 50px;
+    height: 180px;
+}
+
+/* SELECTOR DE CLASE */
+.subtitulo {
+    color: #FFFFFF;
+    margin: 10px;
+    text-align: center;
+}
+
+/* SELECTOR DESCENDIENTE */
+main section {
+    background-color: #FF75F2;
+    margin: 20px;
+    padding: 30px;
+}
+
+/* ENCABEZADOS DE LAS SECCIONES */
+section h2 {
+    color: #FFFFFF;
+    margin: 10px;
+}
+
+/* ENCABEZADOS DE LAS SECCIONES */
+section h3 {
+    color: #141414;
+    margin: 10px;
+}
+
+
+/* HERMANO ADYACENTE */
+h2 + p {
+    color: #141414;
+    margin: 10px;
+}
+
+/* HERMANOS GENERALES */
+h3 ~ ul {
+    background-color: #FF4200;
+    padding: 30px;
+    margin: 10px;
+}
+
+/* TARJETAS */
+.tarjeta {
+    width: 80%;
+    height: 100px;
+    background-color: #9782e2;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+/* PROGRAMACION */
+.actividad {
+    width: 80%;
+    height: 100px;
+    background-color: #7049FF;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+
+/* LISTAS */
+ul {
+    margin: 20px;
+}
+
+ol {
+    margin: 20px
+}
+
+/* CONTENIDO MULTIMEDIA */
+.contenedor-media {
+    width: 90%;
+    margin: 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #9782e2;
+    color: #ffffff;
+    padding: 30px;
+    margin: 0;
+}
