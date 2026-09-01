@@ -83,6 +83,14 @@ h3 ~ ul {
     text-align: center;
 }
 
+/* MUSEOS */
+.museos {
+    width: 80%;
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 10px;
+}
+
 
 /* LISTAS */
 ul {
